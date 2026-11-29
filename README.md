@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-11-26.
+> Auto-committed by Nexus OS. Updated 2026-11-29.
 
-**162** solutions - Easy 34 - Medium 81 - Hard 41
+**163** solutions - Easy 34 - Medium 81 - Hard 42
 
 ## Array (85)
 
@@ -220,4 +220,10 @@
 |---|---|---|---|
 |  | [Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | [cpp](solutions/two-pointers/0000-maximum-number-of-non-overlapping-palindrome-substrings.cpp) |
 |  | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | [cpp](solutions/two-pointers/0000-longest-palindromic-substring.cpp) |
+
+## Union Find (1)
+
+| # | Problem | Difficulty | Solution |
+|---|---|---|---|
+|  | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | [cpp](solutions/union-find/0000-process-restricted-friend-requests.cpp) |
 
