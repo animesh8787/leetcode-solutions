@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-11-29.
+> Auto-committed by Nexus OS. Updated 2026-11-30.
 
-**163** solutions - Easy 34 - Medium 81 - Hard 42
+**164** solutions - Easy 34 - Medium 82 - Hard 42
 
-## Array (85)
+## Array (86)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -92,6 +92,7 @@
 |  | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | [cpp](solutions/array/0000-product-of-the-last-k-numbers.cpp) |
 |  | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | [cpp](solutions/array/0000-maximum-subarray-with-equal-products.cpp) |
 |  | [Smallest Unique Subarray](https://leetcode.com/problems/smallest-unique-subarray/) | Hard | [cpp](solutions/array/0000-smallest-unique-subarray.cpp) |
+|  | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | [cpp](solutions/array/0000-apply-discount-every-n-orders.cpp) |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [cpp](solutions/array/0778-swim-in-rising-water.cpp) |
 
 ## Backtracking (2)
