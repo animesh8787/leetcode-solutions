@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:28:50.715Z",
+ "updated": "2026-12-01T11:17:03.180Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -1803,6 +1803,17 @@
    "ext": "cpp",
    "path": "solutions/array/0000-apply-discount-every-n-orders.cpp",
    "solvedAt": "2026-11-30T09:28:47.099Z",
+   "lang": "cpp"
+  },
+  "ugly-number-iii": {
+   "slug": "ugly-number-iii",
+   "title": "Ugly Number III",
+   "qid": 0,
+   "difficulty": "Medium",
+   "topic": "math",
+   "ext": "cpp",
+   "path": "solutions/math/0000-ugly-number-iii.cpp",
+   "solvedAt": "2026-12-01T11:16:59.231Z",
    "lang": "cpp"
   }
  }
