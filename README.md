@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-11-30.
+> Auto-committed by Nexus OS. Updated 2026-12-01.
 
-**164** solutions - Easy 34 - Medium 82 - Hard 42
+**165** solutions - Easy 34 - Medium 83 - Hard 42
 
 ## Array (86)
 
@@ -135,7 +135,7 @@
 |  | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | Easy | [cpp](solutions/linked-list/0000-remove-duplicates-from-sorted-list.cpp) |
 |  | [Partition List](https://leetcode.com/problems/partition-list/) | Medium | [cpp](solutions/linked-list/0000-partition-list.cpp) |
 
-## Math (17)
+## Math (18)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -156,6 +156,7 @@
 |  | [Gray Code](https://leetcode.com/problems/gray-code/) | Medium | [cpp](solutions/math/0000-gray-code.cpp) |
 |  | [Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/) | Easy | [cpp](solutions/math/0000-count-days-spent-together.cpp) |
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
+|  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
 ## Misc (7)
 
