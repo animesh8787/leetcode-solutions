@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-06.
+> Auto-committed by Nexus OS. Updated 2026-12-07.
 
-**168** solutions - Easy 34 - Medium 85 - Hard 43
+**169** solutions - Easy 34 - Medium 86 - Hard 43
 
 ## Array (88)
 
@@ -172,7 +172,7 @@
 |  | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | - | [cpp](solutions/misc/0000-process-tasks-using-servers.cpp) |
 |  | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | - | [cpp](solutions/misc/0000-minimum-cost-to-acquire-required-items.cpp) |
 
-## String (36)
+## String (37)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -212,6 +212,7 @@
 |  | [Minimum Number of Changes to Make Binary String Beautiful](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium | [cpp](solutions/string/0000-minimum-number-of-changes-to-make-binary-string-beautiful.cpp) |
 |  | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | [cpp](solutions/string/0000-check-if-all-as-appears-before-all-bs.cpp) |
 |  | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | [cpp](solutions/string/0000-resulting-string-after-adjacent-removals.cpp) |
+|  | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | [cpp](solutions/string/0000-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
 
 ## Tree (1)
 
