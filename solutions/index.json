@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:25:20.423Z",
+ "updated": "2026-12-09T12:26:00.747Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -1869,6 +1869,17 @@
    "ext": "cpp",
    "path": "solutions/array/0000-minimum-average-difference.cpp",
    "solvedAt": "2026-12-09T12:25:15.697Z",
+   "lang": "cpp"
+  },
+  "match-substring-after-replacement": {
+   "slug": "match-substring-after-replacement",
+   "title": "Match Substring After Replacement",
+   "qid": 0,
+   "difficulty": "Hard",
+   "topic": "array",
+   "ext": "cpp",
+   "path": "solutions/array/0000-match-substring-after-replacement.cpp",
+   "solvedAt": "2026-12-09T12:25:57.813Z",
    "lang": "cpp"
   }
  }
