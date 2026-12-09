@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-07.
+> Auto-committed by Nexus OS. Updated 2026-12-09.
 
-**169** solutions - Easy 34 - Medium 86 - Hard 43
+**170** solutions - Easy 34 - Medium 87 - Hard 43
 
-## Array (88)
+## Array (89)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -95,6 +95,7 @@
 |  | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | [cpp](solutions/array/0000-apply-discount-every-n-orders.cpp) |
 |  | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | [cpp](solutions/array/0000-smallest-string-with-swaps.cpp) |
 |  | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | [cpp](solutions/array/0000-valid-arrangement-of-pairs.cpp) |
+|  | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | [cpp](solutions/array/0000-minimum-average-difference.cpp) |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [cpp](solutions/array/0778-swim-in-rising-water.cpp) |
 
 ## Backtracking (2)
