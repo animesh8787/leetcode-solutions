@@ -2,9 +2,9 @@
 
 > Auto-committed by Nexus OS. Updated 2026-12-09.
 
-**170** solutions - Easy 34 - Medium 87 - Hard 43
+**171** solutions - Easy 34 - Medium 87 - Hard 44
 
-## Array (89)
+## Array (90)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -96,6 +96,7 @@
 |  | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | [cpp](solutions/array/0000-smallest-string-with-swaps.cpp) |
 |  | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | [cpp](solutions/array/0000-valid-arrangement-of-pairs.cpp) |
 |  | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | [cpp](solutions/array/0000-minimum-average-difference.cpp) |
+|  | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | [cpp](solutions/array/0000-match-substring-after-replacement.cpp) |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [cpp](solutions/array/0778-swim-in-rising-water.cpp) |
 
 ## Backtracking (2)
