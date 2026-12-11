@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-10.
+> Auto-committed by Nexus OS. Updated 2026-12-11.
 
-**172** solutions - Easy 34 - Medium 88 - Hard 44
+**173** solutions - Easy 34 - Medium 89 - Hard 44
 
 ## Array (91)
 
@@ -223,12 +223,13 @@
 |---|---|---|---|
 |  | [Count Nodes Equal to Average of Subtree](https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree/) | Medium | [cpp](solutions/tree/0000-count-nodes-equal-to-average-of-subtree.cpp) |
 
-## Two Pointers (2)
+## Two Pointers (3)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
 |  | [Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/) | Hard | [cpp](solutions/two-pointers/0000-maximum-number-of-non-overlapping-palindrome-substrings.cpp) |
 |  | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | Medium | [cpp](solutions/two-pointers/0000-longest-palindromic-substring.cpp) |
+|  | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | [cpp](solutions/two-pointers/0000-subsequence-after-one-replacement.cpp) |
 
 ## Union Find (1)
 
