@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:59:42.692Z",
+ "updated": "2026-12-12T14:42:02.711Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -1902,6 +1902,17 @@
    "ext": "cpp",
    "path": "solutions/two-pointers/0000-subsequence-after-one-replacement.cpp",
    "solvedAt": "2026-12-11T05:59:38.917Z",
+   "lang": "cpp"
+  },
+  "maximum-product-of-three-elements-after-one-replacement": {
+   "slug": "maximum-product-of-three-elements-after-one-replacement",
+   "title": "Maximum Product of Three Elements After One Replacement",
+   "qid": 0,
+   "difficulty": "Medium",
+   "topic": "array",
+   "ext": "cpp",
+   "path": "solutions/array/0000-maximum-product-of-three-elements-after-one-replacement.cpp",
+   "solvedAt": "2026-12-12T14:41:58.663Z",
    "lang": "cpp"
   }
  }
