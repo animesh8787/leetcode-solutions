@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-11.
+> Auto-committed by Nexus OS. Updated 2026-12-12.
 
-**173** solutions - Easy 34 - Medium 89 - Hard 44
+**174** solutions - Easy 34 - Medium 90 - Hard 44
 
-## Array (91)
+## Array (92)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -98,6 +98,7 @@
 |  | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium | [cpp](solutions/array/0000-minimum-average-difference.cpp) |
 |  | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | [cpp](solutions/array/0000-match-substring-after-replacement.cpp) |
 |  | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | [cpp](solutions/array/0000-replace-elements-in-an-array.cpp) |
+|  | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [cpp](solutions/array/0000-maximum-product-of-three-elements-after-one-replacement.cpp) |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [cpp](solutions/array/0778-swim-in-rising-water.cpp) |
 
 ## Backtracking (2)
