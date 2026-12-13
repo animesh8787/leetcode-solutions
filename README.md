@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-12.
+> Auto-committed by Nexus OS. Updated 2026-12-13.
 
-**174** solutions - Easy 34 - Medium 90 - Hard 44
+**175** solutions - Easy 35 - Medium 90 - Hard 44
 
 ## Array (92)
 
@@ -176,7 +176,7 @@
 |  | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | - | [cpp](solutions/misc/0000-process-tasks-using-servers.cpp) |
 |  | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | - | [cpp](solutions/misc/0000-minimum-cost-to-acquire-required-items.cpp) |
 
-## String (37)
+## String (38)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -217,6 +217,7 @@
 |  | [Check if All A's Appears Before All B's](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | [cpp](solutions/string/0000-check-if-all-as-appears-before-all-bs.cpp) |
 |  | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | [cpp](solutions/string/0000-resulting-string-after-adjacent-removals.cpp) |
 |  | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | [cpp](solutions/string/0000-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp) |
+|  | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | [cpp](solutions/string/0000-replace-all-digits-with-characters.cpp) |
 
 ## Tree (1)
 
