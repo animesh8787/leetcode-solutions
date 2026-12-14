@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:51:36.132Z",
+ "updated": "2026-12-14T18:10:15.920Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -1924,6 +1924,17 @@
    "ext": "cpp",
    "path": "solutions/string/0000-replace-all-digits-with-characters.cpp",
    "solvedAt": "2026-12-13T14:51:31.834Z",
+   "lang": "cpp"
+  },
+  "count-fertile-pyramids-in-a-land": {
+   "slug": "count-fertile-pyramids-in-a-land",
+   "title": "Count Fertile Pyramids in a Land",
+   "qid": 0,
+   "difficulty": "Hard",
+   "topic": "array",
+   "ext": "cpp",
+   "path": "solutions/array/0000-count-fertile-pyramids-in-a-land.cpp",
+   "solvedAt": "2026-12-14T18:10:11.309Z",
    "lang": "cpp"
   }
  }
