@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-14.
+> Auto-committed by Nexus OS. Updated 2026-12-15.
 
-**176** solutions - Easy 35 - Medium 90 - Hard 45
+**177** solutions - Easy 35 - Medium 91 - Hard 45
 
-## Array (93)
+## Array (94)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -100,6 +100,7 @@
 |  | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | [cpp](solutions/array/0000-replace-elements-in-an-array.cpp) |
 |  | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [cpp](solutions/array/0000-maximum-product-of-three-elements-after-one-replacement.cpp) |
 |  | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | [cpp](solutions/array/0000-count-fertile-pyramids-in-a-land.cpp) |
+|  | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | [cpp](solutions/array/0000-find-all-groups-of-farmland.cpp) |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [cpp](solutions/array/0778-swim-in-rising-water.cpp) |
 
 ## Backtracking (2)
