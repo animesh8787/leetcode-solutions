@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:10:15.920Z",
+ "updated": "2026-12-15T11:16:45.504Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -1935,6 +1935,17 @@
    "ext": "cpp",
    "path": "solutions/array/0000-count-fertile-pyramids-in-a-land.cpp",
    "solvedAt": "2026-12-14T18:10:11.309Z",
+   "lang": "cpp"
+  },
+  "find-all-groups-of-farmland": {
+   "slug": "find-all-groups-of-farmland",
+   "title": "Find All Groups of Farmland",
+   "qid": 0,
+   "difficulty": "Medium",
+   "topic": "array",
+   "ext": "cpp",
+   "path": "solutions/array/0000-find-all-groups-of-farmland.cpp",
+   "solvedAt": "2026-12-15T11:16:41.714Z",
    "lang": "cpp"
   }
  }
