@@ -1,10 +1,10 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-15.
+> Auto-committed by Nexus OS. Updated 2026-12-16.
 
-**177** solutions - Easy 35 - Medium 91 - Hard 45
+**178** solutions - Easy 35 - Medium 92 - Hard 45
 
-## Array (94)
+## Array (95)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -101,6 +101,7 @@
 |  | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | [cpp](solutions/array/0000-maximum-product-of-three-elements-after-one-replacement.cpp) |
 |  | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | [cpp](solutions/array/0000-count-fertile-pyramids-in-a-land.cpp) |
 |  | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | [cpp](solutions/array/0000-find-all-groups-of-farmland.cpp) |
+|  | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | [cpp](solutions/array/0000-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp) |
 | 778 | [Swim in Rising Water](https://leetcode.com/problems/swim-in-rising-water/) | Hard | [cpp](solutions/array/0778-swim-in-rising-water.cpp) |
 
 ## Backtracking (2)
