@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-16.
+> Auto-committed by Nexus OS. Updated 2026-12-18.
 
-**178** solutions - Easy 35 - Medium 92 - Hard 45
+**179** solutions - Easy 35 - Medium 92 - Hard 46
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (7)
+## Misc (8)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -178,6 +178,7 @@
 |  | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path/) | Easy | [cpp](solutions/misc/0000-create-grid-with-exactly-one-path.cpp) |
 |  | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | - | [cpp](solutions/misc/0000-process-tasks-using-servers.cpp) |
 |  | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | - | [cpp](solutions/misc/0000-minimum-cost-to-acquire-required-items.cpp) |
+|  | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | [cpp](solutions/misc/0000-minimum-cost-to-divide-array-into-subarrays.cpp) |
 
 ## String (38)
 
