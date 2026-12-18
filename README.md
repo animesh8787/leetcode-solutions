@@ -2,7 +2,7 @@
 
 > Auto-committed by Nexus OS. Updated 2026-12-18.
 
-**179** solutions - Easy 35 - Medium 92 - Hard 46
+**180** solutions - Easy 35 - Medium 93 - Hard 46
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (8)
+## Misc (9)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -179,6 +179,7 @@
 |  | [Process Tasks Using Servers](https://leetcode.com/problems/process-tasks-using-servers/) | - | [cpp](solutions/misc/0000-process-tasks-using-servers.cpp) |
 |  | [Minimum Cost to Acquire Required Items](https://leetcode.com/problems/minimum-cost-to-acquire-required-items/) | - | [cpp](solutions/misc/0000-minimum-cost-to-acquire-required-items.cpp) |
 |  | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard | [cpp](solutions/misc/0000-minimum-cost-to-divide-array-into-subarrays.cpp) |
+|  | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | [cpp](solutions/misc/0000-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 
 ## String (38)
 
