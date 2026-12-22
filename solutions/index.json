@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:06:00.087Z",
+ "updated": "2026-12-22T15:19:59.226Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -1990,6 +1990,17 @@
    "ext": "cpp",
    "path": "solutions/misc/0000-sum-of-subarray-ranges.cpp",
    "solvedAt": "2026-12-20T10:05:56.776Z",
+   "lang": "cpp"
+  },
+  "minimum-deletions-for-at-most-k-distinct-characters": {
+   "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+   "title": "Minimum Deletions for At Most K Distinct Characters",
+   "qid": 0,
+   "difficulty": "Easy",
+   "topic": "misc",
+   "ext": "cpp",
+   "path": "solutions/misc/0000-minimum-deletions-for-at-most-k-distinct-characters.cpp",
+   "solvedAt": "2026-12-22T15:19:54.473Z",
    "lang": "cpp"
   }
  }
