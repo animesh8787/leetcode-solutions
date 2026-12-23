@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-22.
+> Auto-committed by Nexus OS. Updated 2026-12-23.
 
-**182** solutions - Easy 36 - Medium 94 - Hard 46
+**183** solutions - Easy 36 - Medium 94 - Hard 47
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (11)
+## Misc (12)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -182,6 +182,7 @@
 |  | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | [cpp](solutions/misc/0000-longest-arithmetic-sequence-after-changing-at-most-one-element.cpp) |
 |  | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium | [cpp](solutions/misc/0000-sum-of-subarray-ranges.cpp) |
 |  | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [cpp](solutions/misc/0000-minimum-deletions-for-at-most-k-distinct-characters.cpp) |
+|  | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | [cpp](solutions/misc/0000-total-appeal-of-a-string.cpp) |
 
 ## String (38)
 
