@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-24.
+> Auto-committed by Nexus OS. Updated 2026-12-25.
 
-**184** solutions - Easy 36 - Medium 95 - Hard 47
+**185** solutions - Easy 36 - Medium 96 - Hard 47
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (13)
+## Misc (14)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -184,6 +184,7 @@
 |  | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | [cpp](solutions/misc/0000-minimum-deletions-for-at-most-k-distinct-characters.cpp) |
 |  | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | [cpp](solutions/misc/0000-total-appeal-of-a-string.cpp) |
 |  | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [cpp](solutions/misc/0000-bulb-switcher.cpp) |
+|  | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | [cpp](solutions/misc/0000-bulb-switcher-ii.cpp) |
 
 ## String (38)
 
