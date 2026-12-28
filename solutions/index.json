@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:28:26.695Z",
+ "updated": "2026-12-28T09:47:40.234Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -2045,6 +2045,17 @@
    "ext": "cpp",
    "path": "solutions/misc/0000-toggle-light-bulbs.cpp",
    "solvedAt": "2026-12-26T18:28:23.305Z",
+   "lang": "cpp"
+  },
+  "minimum-lights-to-illuminate-a-road": {
+   "slug": "minimum-lights-to-illuminate-a-road",
+   "title": "Minimum Lights to Illuminate a Road",
+   "qid": 0,
+   "difficulty": "Medium",
+   "topic": "misc",
+   "ext": "cpp",
+   "path": "solutions/misc/0000-minimum-lights-to-illuminate-a-road.cpp",
+   "solvedAt": "2026-12-28T09:47:36.746Z",
    "lang": "cpp"
   }
  }
