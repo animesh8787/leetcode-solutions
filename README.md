@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-26.
+> Auto-committed by Nexus OS. Updated 2026-12-28.
 
-**186** solutions - Easy 37 - Medium 96 - Hard 47
+**187** solutions - Easy 37 - Medium 97 - Hard 47
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (15)
+## Misc (16)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -186,6 +186,7 @@
 |  | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | [cpp](solutions/misc/0000-bulb-switcher.cpp) |
 |  | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | [cpp](solutions/misc/0000-bulb-switcher-ii.cpp) |
 |  | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [cpp](solutions/misc/0000-toggle-light-bulbs.cpp) |
+|  | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | [cpp](solutions/misc/0000-minimum-lights-to-illuminate-a-road.cpp) |
 
 ## String (38)
 
