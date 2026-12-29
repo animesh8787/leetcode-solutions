@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:47:40.234Z",
+ "updated": "2026-12-29T10:16:25.695Z",
  "entries": {
   "find-the-index-of-the-first-occurrence-in-a-string": {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
@@ -2056,6 +2056,17 @@
    "ext": "cpp",
    "path": "solutions/misc/0000-minimum-lights-to-illuminate-a-road.cpp",
    "solvedAt": "2026-12-28T09:47:36.746Z",
+   "lang": "cpp"
+  },
+  "maximum-profit-from-valid-topological-order-in-dag": {
+   "slug": "maximum-profit-from-valid-topological-order-in-dag",
+   "title": "Maximum Profit from Valid Topological Order in DAG",
+   "qid": 0,
+   "difficulty": "Hard",
+   "topic": "misc",
+   "ext": "cpp",
+   "path": "solutions/misc/0000-maximum-profit-from-valid-topological-order-in-dag.cpp",
+   "solvedAt": "2026-12-29T10:16:22.006Z",
    "lang": "cpp"
   }
  }
