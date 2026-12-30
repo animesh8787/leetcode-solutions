@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-29.
+> Auto-committed by Nexus OS. Updated 2026-12-30.
 
-**188** solutions - Easy 37 - Medium 97 - Hard 48
+**189** solutions - Easy 38 - Medium 97 - Hard 48
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (17)
+## Misc (18)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -188,6 +188,7 @@
 |  | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | [cpp](solutions/misc/0000-toggle-light-bulbs.cpp) |
 |  | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | [cpp](solutions/misc/0000-minimum-lights-to-illuminate-a-road.cpp) |
 |  | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | [cpp](solutions/misc/0000-maximum-profit-from-valid-topological-order-in-dag.cpp) |
+|  | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [cpp](solutions/misc/0000-kth-distinct-string-in-an-array.cpp) |
 
 ## String (38)
 
