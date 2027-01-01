@@ -1,8 +1,8 @@
 # LeetCode Solutions
 
-> Auto-committed by Nexus OS. Updated 2026-12-31.
+> Auto-committed by Nexus OS. Updated 2027-01-01.
 
-**190** solutions - Easy 39 - Medium 97 - Hard 48
+**191** solutions - Easy 40 - Medium 97 - Hard 48
 
 ## Array (95)
 
@@ -167,7 +167,7 @@
 |  | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | [cpp](solutions/math/0000-stone-removal-game.cpp) |
 |  | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | [cpp](solutions/math/0000-ugly-number-iii.cpp) |
 
-## Misc (19)
+## Misc (20)
 
 | # | Problem | Difficulty | Solution |
 |---|---|---|---|
@@ -190,6 +190,7 @@
 |  | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | [cpp](solutions/misc/0000-maximum-profit-from-valid-topological-order-in-dag.cpp) |
 |  | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | [cpp](solutions/misc/0000-kth-distinct-string-in-an-array.cpp) |
 |  | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | [cpp](solutions/misc/0000-find-center-of-star-graph.cpp) |
+|  | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | Easy | [cpp](solutions/misc/0000-first-bad-version.cpp) |
 
 ## String (38)
 
